@@ -19,6 +19,10 @@
 </tr>
 </table>
 
+<div align="center">
+<img src="docs/web-form.png" alt="The Flask web form used to try the model" width="640"><br><sub><b>The web form</b> for trying the model.</sub>
+</div>
+
 ## Overview
 
 | | |
